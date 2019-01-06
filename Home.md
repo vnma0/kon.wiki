@@ -2,7 +2,7 @@ Chào mừng đến với Wiki của `kon` !
 
 Kon là lớp thứ ba của MIRAI - the Multijudge Independently Rebuilt Asynchronous Interface
 
-[Hestia] -> [Wafter] -> **[Kon]**
+`[Hestia]` -> `[Wafter]` -> **`[Kon]`**
 
 Về mặt kĩ thuật, Kon là:
 
